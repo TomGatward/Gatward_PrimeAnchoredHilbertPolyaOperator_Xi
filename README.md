@@ -2,6 +2,9 @@ A Prime-Side Hilbert-Polya Construction and a Determinant Identity for the Riema
 
 Tom Gatward (ORCID: 0009-0009-1167-6421)
 
+[![DOI](https://zenodo.org/badge/1214055600.svg)](https://doi.org/10.5281/zenodo.19638608)
+
+
 
 ## Overview
 
